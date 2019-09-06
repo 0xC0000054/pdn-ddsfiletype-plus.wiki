@@ -10,11 +10,6 @@
 
 3. Restart Paint.NET.
 
-## Using the plugin
-
-You must rename the file to use the .dds2 file extension before the plugin can load it.   
-For example, if your DDS file is named `MyFile.dds` you would rename it to `MyFile.dds2`.
-
 ### Creating and editing cube maps
 
 See [[Cube Maps]]
