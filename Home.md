@@ -7,6 +7,7 @@
   --------|----------
   Classic | C:\Program Files\Paint.NET\FileTypes    
   Microsoft Store | Documents\paint.net App Files\FileTypes
+  Portable | <Paint.NET folder>\FileTypes
 
 3. Restart Paint.NET.
 
